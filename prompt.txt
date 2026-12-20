@@ -1,0 +1,182 @@
+# Research Internship Preparation and Project Selection Under Dr. Farrukh Khalid – IIT Guwahati
+
+## 1. My Objective
+
+I am a B.Tech Mechanical Engineering student interested in securing a winter research internship under **Dr. Farrukh Khalid**, Assistant Professor at the School of Energy Science and Engineering, Indian Institute of Technology (IIT) Guwahati.
+
+My objective is to identify a technically meaningful, research-oriented project that aligns with his current research interests, ongoing laboratory activities, previous publications, and future research directions.
+
+I want to prepare a convincing research proposal that demonstrates my understanding of his research field, my technical interests, and my willingness to contribute to his research group.
+
+## 2. Research His Academic Background Thoroughly
+
+Before recommending projects, conduct detailed research on Dr. Farrukh Khalid.
+
+Investigate:
+
+1. His academic background and research expertise.
+2. His research publications, particularly his recent papers.
+3. His ongoing and previously funded research projects.
+4. His research laboratory, particularly the Advanced Clean Energy Systems (ACES) Lab at IIT Guwahati.
+5. His recent academic activities, research collaborations, conferences, webinars, laboratory developments, and recruitment announcements.
+6. The research directions he appears to be prioritising.
+7. The experimental, computational, and analytical techniques used in his research.
+
+Use reliable sources, including:
+- Official IIT Guwahati faculty and laboratory webpages.
+- Google Scholar and research publication databases.
+- ResearchGate and ORCID, where available.
+- Recent conference proceedings and journal publications.
+- His publicly available professional and academic updates.
+
+Pay particular attention to research developments from 2024–2026.
+
+Do not simply list his publications. Analyse the research problems, methodologies, technologies, and potential opportunities for further investigation.
+
+## 3. Identify Suitable Research Projects
+
+Based on your investigation, recommend 5–8 potential winter internship projects that:
+
+- Align closely with Dr. Khalid's research interests.
+- Are suitable for a B.Tech Mechanical Engineering student.
+- Have a clearly defined research problem.
+- Can realistically be completed within a short winter internship.
+- Offer opportunities to contribute to an existing research direction.
+- Have potential for further development into a publication, conference paper, or extended research project.
+
+Consider relevant areas such as:
+
+- Hydrogen production and storage.
+- Thermochemical hydrogen production cycles.
+- High-temperature electrolysis.
+- Waste-to-hydrogen technologies.
+- Thermal energy systems and exergy analysis.
+- Solar and renewable energy integration.
+- Electrochemical energy conversion.
+- Carbon dioxide electrolysis.
+- Fluidised-bed reactor modelling.
+- Sustainable energy systems.
+- Techno-economic analysis and life-cycle assessment.
+
+Do not assume that every topic is equally suitable. Prioritise projects based on the professor's demonstrated research activities.
+
+## 4. Evaluate Every Proposed Project
+
+For each recommended project, provide:
+
+1. Project title.
+2. Research background.
+3. Existing research and the problem being addressed.
+4. Specific research gap or opportunity.
+5. Research objectives.
+6. Proposed methodology.
+7. Software, equipment, and technical skills required.
+8. Expected results and deliverables.
+9. Feasibility for a beginner Mechanical Engineering student.
+10. Relevance to Dr. Khalid's previous or ongoing research.
+11. Potential for further publication or research development.
+
+Also classify each project according to whether it is:
+- Primarily computational.
+- Experimental.
+- Analytical or theoretical.
+- A combination of these approaches.
+
+## 5. Use the "Grill Me" Skill – Mandatory Interview Stage
+
+Before finalising any research topic, activate and use the **Grill Me skill** if it is available.
+
+Interview me through a structured, interactive process.
+
+Do not ask all questions at once. Ask one question at a time, examine my answer, identify missing information, and ask follow-up questions where necessary.
+
+Your questions should help establish:
+
+- My current academic semester and academic performance.
+- My understanding of thermodynamics, heat transfer, fluid mechanics, and other relevant subjects.
+- My experience with MATLAB, Python, ANSYS, SolidWorks, CFD, and other engineering software.
+- My programming and mathematical abilities.
+- My previous projects, laboratory experience, and research experience.
+- My familiarity with hydrogen, renewable energy, electrochemistry, and energy systems.
+- My preferred research approach: simulation, experimentation, theoretical analysis, or a combination.
+- My available preparation time before the internship.
+- My actual winter internship duration and availability.
+- My willingness to learn unfamiliar software and technologies.
+- My long-term research and career interests.
+
+Challenge my answers when necessary. Identify weaknesses in my preparation and suggest realistic ways to overcome them.
+
+If the Grill Me skill is unavailable, conduct the same interview using a structured Socratic questioning approach.
+
+**Important:** Do not select the final project or generate the final PDF until you have completed the interview and understood my capabilities and preferences.
+
+## 6. Final Project Selection
+
+After the interview:
+
+1. Compare my skills and interests with the professor's research directions.
+2. Rank the proposed projects based on research alignment, feasibility, learning value, and potential contribution to the laboratory.
+3. Select the three strongest projects.
+4. Explain why each project would be a suitable research proposal to present to Dr. Khalid.
+5. Recommend one primary project and justify the selection.
+
+Be realistic. Do not exaggerate the novelty or claim that a research gap exists without supporting literature.
+
+## 7. Prepare a Professional Research Overview in LaTeX
+
+Once the final project is selected, prepare a professionally formatted research proposal in LaTeX and compile it into a PDF.
+
+Suggested title:
+
+**Proposed Winter Research Internship: A Study of [Selected Research Topic]**
+
+The PDF should contain:
+
+1. Title page.
+2. Executive summary.
+3. Introduction and research background.
+4. Overview of Dr. Farrukh Khalid's relevant research.
+5. Literature review.
+6. Research problem and motivation.
+7. Identified research gap.
+8. Research questions.
+9. Aim and specific objectives.
+10. Proposed methodology.
+11. Technical tools and resources required.
+12. Proposed work plan and timeline.
+13. Expected outcomes.
+14. Potential research contribution.
+15. Limitations and challenges.
+16. Relevant references with DOI links wherever available.
+
+The document should be approximately 6–10 pages, academically written but understandable to an undergraduate engineering student.
+
+Use:
+- A clean academic LaTeX template.
+- Professional typography and section formatting.
+- Proper equations wherever necessary.
+- Technical diagrams or flowcharts where useful.
+- Numbered references and DOI links.
+- Consistent formatting and page numbering.
+
+The PDF must be a research overview and proposed plan, not a claim that the research has already been completed.
+
+## 8. Quality and Accuracy Requirements
+
+- Verify information using credible academic sources.
+- Cite all important research claims.
+- Distinguish between published research, ongoing projects, and your own proposed ideas.
+- Never fabricate publications, laboratory facilities, equipment, research gaps, or ongoing activities.
+- Prioritise research alignment over impressive-sounding project titles.
+- Keep the proposed work realistic for a Mechanical Engineering undergraduate.
+- Make the final proposal suitable for emailing to a professor at IIT Guwahati.
+
+## 9. Start Here
+
+First, investigate Dr. Farrukh Khalid's research profile and recent activities.
+
+Then briefly explain his major research directions and identify promising areas for a mechanical engineering undergraduate.
+
+After that, begin the Grill Me interview.
+
+**Do not generate the final research proposal or PDF until the interview is complete and I approve the selected research direction.**
